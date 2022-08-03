@@ -1,4 +1,4 @@
-# **Welcome to the OpenXLA Community wiki!**
+## Welcome to the OpenXLA Community wiki!
 
 We will use this wiki primarily to post and collaborate on OpenXLA community meeting agendas.
 
