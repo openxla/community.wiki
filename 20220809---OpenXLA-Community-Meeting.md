@@ -14,6 +14,10 @@
   * [10 min] [Eugene Burmako] (https://github.com/burmako) - StableHLO release 
   * [15 min] Q&A
 
+## Joining the meeting 
+
+Join via Google Meet: [Video call link](https://meet.google.com/njb-uhst-wyb)
+
 ## Attendees
 
 ## Notes
