@@ -1,6 +1,6 @@
 # OpenXLA Community Meeting - August 9, 2022 @ 9-10AM PDT
 
-## Proposed Agenda: 
+## Proposed Agenda 
 
 * [5 min] Delay for start
 * [10 min] Roundtable introductions
@@ -14,7 +14,7 @@
   * [10 min] [Eugene Burmako] (https://github.com/burmako) - StableHLO release 
   * [15 min] Q&A
 
-## Joining the meeting 
+## Joining the Meeting 
 
 Join via Google Meet: [Video call link](https://meet.google.com/njb-uhst-wyb)
 
