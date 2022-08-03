@@ -1,4 +1,4 @@
-# OpenXLA Community Meeting - August 9, 2022 @ 9-10AM PDT
+## Time: 9-10AM PDT (4-5PM UTC)
 
 ## Proposed Agenda 
 
