@@ -9,7 +9,7 @@
   * Design docs & proposals 
   * Meeting cadence & structure 
 * Roadmap updates & discussion 
-  * [10 min] [Mehdi Amini](https://github.com/joker-eph) - Update on short-term standalone repo refactoring
+  * [10 min] [Mehdi Amini](https://github.com/joker-eph) - Update on short-term standalone repo refactoring, XLA roadmap preview
   * [10 min] [Eugene Burmako](https://github.com/burmako) - StableHLO release 
   * [15 min] Q&A - Please add your Q's to [this thread](https://github.com/openxla/community/discussions/5)
 * [5 min] Wrap up and next steps
