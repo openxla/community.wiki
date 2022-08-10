@@ -18,6 +18,4 @@
 
 Join via Google Meet: [Video call link](https://meet.google.com/njb-uhst-wyb)
 
-## Attendees
-
-## Notes
+## [Meeting archive](https://github.com/openxla/community/tree/main/meetings/20220809-community-meeting)
