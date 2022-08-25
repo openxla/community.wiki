@@ -1,4 +1,4 @@
-Meeting Schedule 
+## Meeting Schedule 
 
 * **OpenXLA Community Meeting**: Third Tuesdays 8-9 AM PDT (3-4PM UTC)
 * **OpenXLA APAC-Friendly Community Meeting**: TBD
