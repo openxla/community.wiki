@@ -1,8 +1,12 @@
-## Welcome to the OpenXLA Community wiki!
+Meeting Schedule 
 
-We will use this wiki primarily to post and collaborate on OpenXLA community meeting agendas.
+* **OpenXLA Community Meeting**: Third Tuesdays 8-9 AM PDT (3-4PM UTC)
+* **OpenXLA APAC-Friendly Community Meeting**: TBD
+* **Technical Working Groups**: TBD
 
 ## Upcoming Meetings
+
+* 2022-09-29, 8-9 AM PDT (3-4PM UTC)
 
 ## Previous Meetings 
 
