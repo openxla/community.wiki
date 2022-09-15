@@ -16,6 +16,6 @@
 Join via Zoom [[link](
  https://us02web.zoom.us/j/87557882524?pwd=QUJZQlZub0tRTk1CbCt4eFYzZ0lJUT09)]
 
-## Meeting archive
+## Meeting Archive
 
 To be shared after meeting. 
