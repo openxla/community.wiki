@@ -1,4 +1,4 @@
-## Time: 9-10AM PDT (4-5PM UTC)
+## Time: 8-9AM PDT (3-4PM UTC)
 
 ## Proposed Agenda 
 
