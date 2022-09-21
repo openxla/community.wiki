@@ -1,6 +1,6 @@
 ## Time: 8-9AM PDT (3-4PM UTC)
 
-## Proposed Agenda 
+## Agenda 
 
 * Welcome (10 min)
   * New collaborators
@@ -18,4 +18,5 @@ Join via Zoom [[link](
 
 ## Meeting Archive
 
-To be shared after meeting. 
+ * [Notes](https://github.com/openxla/community/tree/main/meetings/20220920-community-meeting/NOTES.md/)
+ * [Slides](https://github.com/openxla/community/blob/main/meetings/20220920-community-meeting/%5BPublic%5D%20SIG%20OpenXLA%20Meeting%202022.9.20.pdf)
